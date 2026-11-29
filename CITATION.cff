@@ -15,9 +15,13 @@ authors:
   - family-names: Mitchell
     given-names: Lewis
     affiliation: "School of Mathematical Sciences, Adelaide University, Adelaide, SA 5005, Australia"
+    orcid: "https://orcid.org/0000-0001-8191-1997"
+    email: lewis.mitchell@adelaide.edu.au
   - family-names: Bala
     given-names: Indu
     affiliation: "School of Computer Science and Information Technology, Adelaide University, Adelaide, SA 5005, Australia"
+    orcid: "https://orcid.org/0000-0001-8016-9364"
+    email: indu.bala@adelaide.edu.au
 keywords:
   - feature selection
   - particle swarm optimisation
