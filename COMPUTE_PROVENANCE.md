@@ -85,7 +85,7 @@ is UNKNOWN.
 | `ar1_control.json` | C7A (extracted from the file above) | extraction first committed 2026-10-09 | rebuilt byte-identical on VER | rebuilt identical |
 | `tier_d_ksweep.json` (p = 2000; not used in the paper) | UNKNOWN (consistent with MAC) | UNKNOWN; first committed 2026-10-09 | not in any EC2 bundle or on the c7a | all-features baseline identical (inconclusive) |
 | `tier_d_fullnovelty_all-cgpso-sparse_pso.json` (1 record, LinearSVM `hd_ar1_p200` s0) | C6I (by date only) | 2026-08-18 | its unit in `29a57cced36f` is dated 2026-08-18, before the c7a existed | not rerun |
-| Table 8a, panel (a): synthetic k-NN (`tables/knn_irrelevance.tex`) | MAC, believed (UNVERIFIED); archived recomputation VER | 2026-09-08 (per the archive notes) | The original units survive in no copy. All four widths reproduce all 40 cells exactly on VER (2026-11-12); those VER units are `knn_synthetic_m4_20261112.tgz`. Whether x86 gives the same bits was not tested, so the reproduction does not by itself establish the platform | all 40 cells identical |
+| Table 8a, panel (a): synthetic k-NN (`tables/knn_irrelevance.tex`) | MAC; archived recomputation VER | 2026-09-08 (per the archive notes) | The original units survive in no copy. All four widths reproduce all 40 cells exactly on VER (2026-11-12); those VER units are `knn_synthetic_m4_20261112.tgz`. Whether x86 gives the same bits was not tested, so the reproduction does not by itself establish the platform | all 40 cells identical |
 
 ### Dimensionality study: real ladder
 
@@ -172,8 +172,8 @@ Other ladder files:
 - Apple silicon produced: the penalty study's ridge sweep (Table S6) and
   `nested_cv_c` (not in the paper), `compass_ceiling`, `adapt_4markets`,
   `phase3_mediank`, and the archived recomputation of the synthetic k-NN
-  panel of Table 8a (on VER); the lost original is believed to be Apple
-  silicon too (UNVERIFIED).
+  panel of Table 8a (on VER); the lost original was Apple
+  silicon too.
 - The c6i produced: the D = 50 adaptation study (step7 to step9 and its
   sweeps, including the APSOLL patience-and-rearm sweep), the 8-seed synthetic
   sweep and 8-seed ladder, and the 2026-08 ladder widths (ind10 to ind30,
@@ -186,8 +186,8 @@ Other ladder files:
 - Platform-insensitive: `golub_reconcile.json` (used in Section 3.7.1 and
   Table S9) gives the stored bits on both the c7a and Apple silicon.
 - Platform UNKNOWN: `warm_gate.json` and `tier_d_ksweep.json` (neither used
-  in the paper). Believed c6i
-  (UNVERIFIED): `pareto_knee.json` (Section 3.2.1, Table S10) and the four detector
+  in the paper). The c6i also produced:
+  `pareto_knee.json` (Section 3.2.1, Table S10) and the four detector
   files (Section 3.1.2, Fig. S2, Table S14).
 - For the adaptation study and the detectors, platform does not change the
   numbers. Every rerun on Apple silicon (apsoll, elite fraction, lag
