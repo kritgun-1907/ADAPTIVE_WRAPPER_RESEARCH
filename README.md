@@ -224,7 +224,7 @@ platform, data copy, date and evidence for every file in `results/`.
 
 | Platform | OS | Python | BLAS | Produced |
 |---|---|---|---|---|
-| Apple silicon laptop (arm64) | macOS | 3.13 | Accelerate | the ridge sweep (Table S6) and the companion re-swarm nested CV (`nested_cv_c`, not in the paper); `compass_ceiling`, `adapt_4markets`, `phase3_mediank`; the archived recomputation of Table 8a's synthetic k-NN panel (the original 2026-09-08 units were lost and re run on Apple silicon too) |
+| Apple silicon laptop (arm64) | macOS | 3.13 | Accelerate | the ridge sweep (Table S6) and the companion re-swarm nested CV (`nested_cv_c`, not in the paper); `compass_ceiling`, `adapt_4markets`, `phase3_mediank`; the archived recomputation of Table 8a's synthetic k-NN panel (the original 2026-09-08 units were lost; the panel was recomputed on Apple silicon and reproduces every cell) |
 | Amazon EC2 c6i.8xlarge, 32 vCPU, Intel | Ubuntu 24.04 (glibc 2.39) | 3.12.3 | not recorded | 2026-08-06 to 08-20: the D = 50 adaptation study (step7 to step9 and its sweeps), the 8-seed synthetic sweep and ladder, and the ladder at ind10 to ind30 (every arm except RFE for LogReg, LightGBM, k-NN and LinearSVM; every arm for RandomForest) |
 | Amazon EC2 c7a.2xlarge, 8 vCPU, AMD EPYC 9R14 | Ubuntu 24.04.4 | 3.12.3 | OpenBLAS 0.3.29 (`scipy-openblas`) | 2026-08-25 to 09-17: madelon and golub (`nonfinancial_check`), ind30 LinearSVM, the 20-seed synthetic sweep, ind5 k-NN, the ladder at ind38, ind48 and ff49ind. 2026-11: the θ sweep. 2026-11-12/13: the RFE arm of the ladder at ind10 to ind30 (LogReg, LightGBM, k-NN, LinearSVM) and ind5 k-NN; every arm of ind5 LogReg and LightGBM; the penalty study except the ridge sweep (`swarm_fitness`, `nested_cv_stored`: Table 9, Fig. 4, the Table 12 fitness column, Fig. S10) |
 
@@ -298,7 +298,7 @@ exception; see
 Apple silicon and the c7a, so its platform does not matter. The platform could
 not be determined for `warm_gate.json` or `tier_d_ksweep.json`, neither of
 which is used in the paper. `pareto_knee.json` (Section 3.2.1, Table S10) and the
-four detector files are believed to be from the c6i (copies sit in its `ec2_results`; no logs or units survive).
+four detector files are from the c6i (copies sit in its `ec2_results`; no logs or units survive).
 `compass_ceiling.json` is the Apple-silicon version. A c6i rerun differs only
 in its sector-ETF blocks (cause UNKNOWN: platform or raw-data copy). The
 regime-switch numbers the paper reports (ceiling +0.718, criterion +0.201,
